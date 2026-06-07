@@ -1,0 +1,6 @@
+{
+  "name": "Pathfinding Visualizer",
+  "description": "Interactive graph traversal visualizer. Place nodes, draw walls, generate mazes, and watch A*, Dijkstra, BFS, and DFS find the shortest path.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
